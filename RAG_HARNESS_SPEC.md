@@ -13,8 +13,7 @@ contract; the evaluator then computes deterministic metrics and a release gate.
 `INIT -> AUDIT -> GOLD_SET -> BASELINE -> EVALUATE -> DIAGNOSE -> EXPERIMENT -> REGRESSION -> RELEASE_GATE`
 
 V0.4.1 directly automates configuration validation, deterministic evaluation,
-contract-integrity recording, and release gating. The remaining phases have
-operational protocols in `protocols/`.
+contract-integrity recording, and release gating.
 
 ## Evaluation contract
 

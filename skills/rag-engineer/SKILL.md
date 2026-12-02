@@ -5,8 +5,8 @@ description: Evaluate, diagnose, harden, and release-gate RAG systems with immut
 
 # RAG Engineer
 
-Treat this repository as the normative authority. Read `RAG_HARNESS_SPEC.md`,
-then `protocols/00-intake-risk.md`, and only the protocol for the active phase.
+Treat this repository as the normative authority. Read `RAG_HARNESS_SPEC.md`
+before running configuration validation, evaluation, or release gating.
 
 ## Non-negotiable invariants
 
